@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+      /* @apply h-screen; */
+      /* @apply bg-[url('../../public/background_3.jpg')]; */
+    }
+    img {
+      @apply inline-block;
+    }
+  }
+
